@@ -1,0 +1,9 @@
+{
+  "team_name": "emmanuel_owusu",
+  "model_name": "EchoGNN",
+  "submission_type": "human",
+  "efficiency_metrics": {
+    "inference_time_ms": 5.2,
+    "total_params": 52,506
+  }
+}
